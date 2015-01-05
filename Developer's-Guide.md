@@ -18,8 +18,7 @@ Adjust your settings to match the ones of the figure before clicking on "Formatt
 The [formatter configuration](https://github.com/andreas-eberle/settlers/tree/master/docs/eclipse-setup/formatterConfiguration.xml) can be found in the repository at "docs/eclipse-setup/formatterConfiguration.xml".
 
 #### Further Plugins
-- FindBugs
-- Checkstyle
+- FindBugs: Useful to detect potential problems
 
 
 ### Starting Swing UI
