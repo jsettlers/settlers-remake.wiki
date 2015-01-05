@@ -7,15 +7,15 @@ In order to start development check out the repository into a clean folder. This
 In order to create the Eclipse workspace, just enter the folder's location when asked for the workspace. Eclipse will create the workspace automatically on the first startup. After Eclipse started, no projects will be displayed, yet. In order to import the existing project, right-click in the "Package Explorer" View and select "Import...". Choose "General" -> "Existing Projects into Workspace" -> "Next". Select the "root directory" as the workspace's location. Now you should see the "Compiler" project. After selecting it and clicking "Finish", you've successfully created the workspace.
 
 #### Eclipse Auto Formatter
-The team uses a common [Eclipse auto formatter configuration](docs/eclipse-setup/formatterConfiguration.xml). To configure Eclipse correctly, open the workspace containing the project and select "Window" -> "Preferences" in the top bar. In the search field of the dialog, type "save actions" and select the Java save actions as shown in the picture below.
+The team uses a common [Eclipse auto formatter configuration](https://github.com/andreas-eberle/settlers/tree/master/docs/eclipse-setup/formatterConfiguration.xml). To configure Eclipse correctly, open the workspace containing the project and select "Window" -> "Preferences" in the top bar. In the search field of the dialog, type "save actions" and select the Java save actions as shown in the picture below.
 
-![configuring save actions](docs/eclipse-setup/01_configuringSaveActions.png)
+![configuring save actions](https://github.com/andreas-eberle/settlers/blob/master/docs/eclipse-setup/01_configuringSaveActions.png)
 
 Adjust your settings to match the ones of the figure before clicking on "Formatter" and then "Import".
 
-![importing formatter](docs/eclipse-setup/02_importingFormatter.png)
+![importing formatter](https://github.com/andreas-eberle/settlers/blob/master/docs/eclipse-setup/02_importingFormatter.png)
 
-The [formatter configuration](docs/eclipse-setup/formatterConfiguration.xml) can be found in the repository at "docs/eclipse-setup/formatterConfiguration.xml".
+The [formatter configuration](https://github.com/andreas-eberle/settlers/tree/master/docs/eclipse-setup/formatterConfiguration.xml) can be found in the repository at "docs/eclipse-setup/formatterConfiguration.xml".
 
 #### Further Plugins
 - FindBugs
