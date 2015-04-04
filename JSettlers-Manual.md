@@ -24,6 +24,7 @@ As soon as you started a game, you'll see the following interface. In the left m
   - Left click on a position to change your view there.
   - Right click on a position when having soldiers selected, to move them to the selected position.
 - **Saving a game** can be done with **F2**. Please Note: At the moment, saved games can only be resumed as single player games. However, you can save a multiplayer game to resume it later on in single player.
+- A game can be **quit** by pressing **q**. Please be aware that there is currently no double check, if you really want to quit.
 
 ![Image of the game with selected settlers.](https://github.com/andreas-eberle/settlers-remake/blob/master/docs/wiki/manual/JSettlers_Game_People.png)
 - You can **select your settlers** by either left klicking on them to select a single one, or holding the left mouse button to draw a rectangle to select settlers in the rectangle.
@@ -40,8 +41,11 @@ As soon as you started a game, you'll see the following interface. In the left m
     3. Military buildings (e.g. towers, barrack)
     4. Houses to get new settlers
   - When selecting a building to construct, colored dots will visualize the time needed to flatten that area when building there. Whereas green indicates the requirement for little flattening work, red means a lot of work needs to be done. If there is no dot a position, this building can't be built there. This can be due to an obstacle or to much work for flattening.
-- 
 
+![Modifying a building.](https://github.com/andreas-eberle/settlers-remake/blob/master/docs/wiki/manual/JSettlers_Game_Building.png)
+- You can select a building by left clicking on it.
+  - The menu on the left gives you certain options for this building:
+    1. 
 
 
 # Map Editor
