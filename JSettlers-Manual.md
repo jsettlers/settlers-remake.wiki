@@ -2,7 +2,7 @@ Our JSettlers is a remake of the original "The Settlers III" game and therefore 
 
 # JSettlers
 ## Menu!
-[[/docs/wiki/manual/JSettlers_Game.png)]]
+[[/docs/wiki/manual/JSettlers_Game.png]]
 
 
 ## In The Game
