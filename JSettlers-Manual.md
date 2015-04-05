@@ -15,7 +15,7 @@ The following image shows the current menu.
 - "neues Netzwerkspiel" = "start new network game": Here you can start a new network game. After you've chosen the map, you'll be shown a list of the players that already joined the game. As soon as all of them are ready, any player can start the game.
 - "Netzwerkspiel beitreten" = "join a multiplayer game": When selecting this option, a list of network games waiting for players, is displayed. Select the game you want to join and continue with the "Start" button in the lower right corner.
 
-## In The Game
+## In the Game
 As soon as you started a game, you'll see the following interface. In the left menu, known from the original game, only the building menu can be used yet. 
 
 ![Image of the newly started game.](https://github.com/andreas-eberle/settlers-remake/blob/master/docs/wiki/manual/JSettlers_Game.png)
@@ -28,6 +28,7 @@ As soon as you started a game, you'll see the following interface. In the left m
 - With scrolling, you can **zoom in and out** on the map. 
 - Pressing **F12** fast forwards the game time one minute (only in single player).
 - Repeatedly hitting **+**/**-** continuously increases / decreases the game time permanently.
+- The production of the tools and weapons smiths cannot be configured currently. Therefore the tools smith produces all the tools required by your settlers. Be aware that this can cause a lot of hammers and shovels to be produced if there is currently a high demand for builders ("Bauarbeiter") and flatteners ("Planierer"). In contrast, the weapons smith produces a fixed percentage of each type of weapons.
 
 ![Image of the game with selected settlers.](https://github.com/andreas-eberle/settlers-remake/blob/master/docs/wiki/manual/JSettlers_Game_People.png)
 - You can **select your settlers** by either left clicking on them to select a single one, or holding the left mouse button to draw a rectangle to select settlers in the rectangle.
