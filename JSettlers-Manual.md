@@ -20,7 +20,7 @@ As soon as you started a game, you'll see the following interface. In the left m
 
 ![Image of the newly started game.](https://github.com/andreas-eberle/settlers-remake/blob/master/docs/wiki/manual/JSettlers_Game.png)
 
-- In the upper right corner, you can see the minimap giving you an overview of the world you know.
+- In the upper left corner, you can see the minimap giving you an overview of the world you know.
   - Left click on a position to change your view there.
   - Right click on a position when having soldiers selected, to move them to the selected position.
 - **Saving a game** can be done with **F2**. Please Note: At the moment, saved games can only be resumed as single player games. However, you can save a multiplayer game to resume it later on in single player.
