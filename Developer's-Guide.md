@@ -56,6 +56,7 @@ Install the Eclipse Code Formatter Plugin as shown in the following figure.
 [[https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/04_ideaPluginEclipseFormatter.png|alt=eclipse code formatter plugin]]
 
 After you have installed the plugin (maybe a restart of IntelliJ is required) configure the Eclipse Code Formatter Plugin. Use the ```docs/eclipse-setup/formatterConfiguration.xml```which is contained in the repository.
+Add the packages ```go``` and ```jsettlers``` to ```Import order [x] Manual configuration``` and order all packages as shown.
 
 [[https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/05_ideaPluginEclipseFormatterImportFormatter.png|alt=configure eclipse code formatter plugin]]
 
