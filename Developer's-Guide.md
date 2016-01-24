@@ -51,7 +51,18 @@ Set the combining imports thresholds to 99.
 Set encoding in "General" -> "Workspace" -> "Text file encoding" to "UTF-8" (Works with all special chars of all languages)
 
 ##### IntelliJ IDEA
-For IntelliJ IDEA, there is a plugin to use the Eclipse Auto Formatter configuration. For example [this article](http://blog.jetbrains.com/idea/2014/01/intellij-idea-13-importing-code-formatter-settings-from-eclipse/) covers the subject and gives a detailed manual.
+Install the Eclipse Code Formatter Plugin as shown in the following figure.
+
+[[https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/04_ideaPluginEclipseFormatter.png|alt=eclipse code formatter plugin]]
+
+After you have installed the plugin (maybe a restart of IntelliJ is required) configure the Eclipse Code Formatter Plugin. Use the ```docs/eclipse-setup/formatterConfiguration.xml```which is contained in the repository.
+
+[[https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/05_ideaPluginEclipseFormatterImportFormatter.png|alt=configure eclipse code formatter plugin]]
+
+To prevent unnecessary merge conflicts, organize the imports as shown in the following figure.
+Set the combining imports thresholds to 99.
+
+[[https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/06_ideaImportsConfiguration.png|alt=organize imports in idea]]
 
 #### Further Plugins
 - Android Development Tools for Eclipse: Required for building, running and developing the Android version of JSettlers in Eclipse. You furthermore require the Android SDK installed on your machine. Even if you don't want to develop the Android version, this is recommended, as without it, you will have compile errors in the Android projects, making it hard to find real compile errors introduced by your changes.
