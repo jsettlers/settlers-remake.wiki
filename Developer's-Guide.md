@@ -42,6 +42,12 @@ Adjust your settings to match the ones of the figure before clicking on "Formatt
 
 The [formatter configuration](https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/formatterConfiguration.xml) can be found in the repository at "docs/eclipse-setup/formatterConfiguration.xml".
 
+To prevent unnecessary merge conflicts, organize the imports as shown in the following figure.
+Add the packages ```go``` and ```jsettlers``` and order all packages as shown.
+Set the combining imports thresholds to 99.
+
+[[https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/03_eclipseImportsConfiguration.png|alt=organize imports in eclipse]]
+
 Set encoding in "General" -> "Workspace" -> "Text file encoding" to "UTF-8" (Works with all special chars of all languages)
 
 ##### IntelliJ IDEA
