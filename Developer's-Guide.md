@@ -16,7 +16,7 @@ In order to assist development, follow these steps:
 4. Import all projects in the cloned repository into your Eclipse Workspace (via "File" -> "Import" -> "Existing Projects into Workspace"). As this repository contains multiple Eclipse Projects, we recommend creating a new workspace for it.
 5. Build all the projects. This is easiest done with "CTRL + B". Alternatively, you can right click the jsettlers.main.swing -> build -> build.ant and click "Run as" and chose "Ant Build". If you have trouble building the projects, the following steps might help:
   - Clean and build all the projects.
-  - Make sure the project jsettlers.common has a source folder called "gen". If not, refresh the project. If it still isn't there, try to explicitly build the project (right click on the project -> "Build Project").
+  - Make sure the projects jsettlers.common and jsettlers.graphics have a source folder called "gen". If not, refresh the respective project. If it still isn't there, try to explicitly build the project (right click on the project -> "Build Project").
   - After that, rebuild all projects (without a clean!). You can do this with "CTRL + B".
   - If there is still a project refusing to build, try to explicitly build that one via right click on the project -> "Build Project". 
   - If you know how to fix this trouble, I'm looking forward to your hints and code changes ;).
