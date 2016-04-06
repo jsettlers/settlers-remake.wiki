@@ -22,11 +22,11 @@ Android currently still uses the [Android Developer Tools](http://developer.andr
 
 Select File->Import->Existing Projects into Workspace. Select all projects found in the `settlers-remake` directory.
 
-## Run swing
+## Run using Swing
 
 In the project `jsettlers.main.swing`, find the class `SwingManagedJSettlers`. Run it.
 
-## Run Android
+## Run for Android
 
 If you see compile errors, try re-compiling that project. Android is not always catching up with the resources created by our build process.
 
