@@ -21,3 +21,9 @@ sdk.dir=<path to where you put your android sdk>
 ```
 ./gradlew runAndroid
 ```
+
+## Build the release
+```
+./gradlew :assembleDist
+```
+You will find it in /build/distributions
