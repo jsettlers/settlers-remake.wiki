@@ -38,6 +38,8 @@ You need to download [IntelliJ IDEA](https://www.jetbrains.com/idea/) or [Androi
 
 Start it. When prompted about the project directory, point it to where you cloned our repository to.
 
+You should follow our guide to set up code formatting.
+
 ### Limitations / Problems
 
 While many of our projects are compatible to Java 1.7 (thanks to Android) the tests all allow for Java 1.8 to be used. IntelliJ does not support different source compatibilities for tests and java files. Simply ignore the compatibility errors for now.
@@ -59,3 +61,5 @@ You can now `Finish` the import.
 ### Known problems
 
 Eclipse cannot handle different test / java dependencies. Eclipse will be complaining about cyclic dependencies. You can still use it.
+
+We do not support compiling Android using eclipse, but feel free to try ;-).
