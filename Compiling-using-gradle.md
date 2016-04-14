@@ -1,29 +1,61 @@
-<work in progress>
-
 ### Check out the repository
 ```
 git clone https://github.com/jsettlers/settlers-remake.git
 ```
 
-## Download and set up Android SDK
+### Download and set up Android SDK
 * Download the Android SDK
 * Create a new file called `local.properties`:
 ```
 sdk.dir=<path to where you put your android sdk>
 ```
 
-## Run
+### Run
 ```
 ./gradlew run
 ```
+You can also use `runMapCreator` to start the map creator.
 
-## Run on your Android device:
+In this configuration, all maps including the test maps are available to be played.
+
+Run on your Android device:
 ```
 ./gradlew runAndroid
 ```
 
-## Build the release
+### Build the release
 ```
 ./gradlew :assembleDist
 ```
-You will find it in /build/distributions
+You will find the zip files in /build/distributions
+
+The maps in the `maps/release` directory are packed into the release ZIP and the Android APK package.
+
+# Using IntelliJ / Android studio
+You should first follow the above steps until you can run the application.
+
+You need to download [IntelliJ IDEA](https://www.jetbrains.com/idea/) or [Android Studio 2.0](http://developer.android.com/sdk/index.html).
+
+Start it. When prompted about the project directory, point it to where you cloned our repository to.
+
+### Limitations / Problems
+
+While many of our projects are compatible to Java 1.7 (thanks to Android) the tests all allow for Java 1.8 to be used. IntelliJ does not support different source compatibilities for tests and java files. Simply ignore the compatibility errors for now.
+
+# Eclipse
+
+Download the latest eclipse for Java release.
+
+Start eclipse. You can chose any workspace you want but I suggest you use the root directory of our git.
+
+Go to `File`->`Import...`. Select `Gradle Project`.
+
+Click `Next` until you are asked for the `Project root directory`. Enter the git root there.
+
+Click `Next`. If JDK 1.8 is not your default JDK, you can set the `Java home directory`.
+
+You can now `Finish` the import.
+
+### Known problems
+
+Eclipse cannot handle different test / java dependencies. Eclipse will be complaining about cyclic dependencies. You can still use it.
