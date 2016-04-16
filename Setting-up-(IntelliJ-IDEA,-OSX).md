@@ -36,14 +36,19 @@ echo "sdk.dir=/usr/local/opt/android-sdk" >> local.properties
 
 ## Start IntelliJ IDEA
 Run the application once with Gradle to prepare the `settlers-remake` folder for IntelliJ IDEA
+
 ```bash
 ./gradlew run
 ```
 
 Download the [IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download/) and start it.
+
 Click `Import Project`
+
 Select `settlers-remake/build.gradle` and click `OK`
+
 In `Import Project from Gradle` dialog click `OK`
+
 In `Gradle Project Data to Import` dialog click `OK`
 
 ## Run using Swing
