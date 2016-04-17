@@ -1,3 +1,5 @@
+Warning: This seems to work fine for OSX but IntelliJ seems to have problems on Linux.
+
 ## Clone the repository
 
 ```bash
@@ -9,10 +11,14 @@ This should have created a new directory: `settlers-remake`
 
 ## Install Android SDK
 
+Linux users download the command line tools at the bottom of the [Android SDK](http://developer.android.com/sdk/index.html) page.
+
 ```bash
+# Mac
 brew install android # install SDK Manager
 android              # start SDK Manager GUI
 ```
+
 Install the following items
 * Tools/Android SDK Build-tools version 19.1
 * Android 4.4.2 (API 19)/SDK Platform
@@ -55,3 +61,10 @@ In `Gradle Project Data to Import` dialog click `OK`
 
 In the project jsettlers.main.swing, find the class SwingManagedJSettlers. Run it.
 
+## NPE on run
+
+When you cannot run the settlers application and experience a NullPointerException on start, you cannot run the application from inside IntelliJ idea.
+
+There seems to be a bug where IntelliJ does not recognize different classes and resources directories. This is why the resources are missing in the classpath. I did not find any way to fix this.
+
+For now, you can use Eclipse or run it manually using `./graldlew run`
