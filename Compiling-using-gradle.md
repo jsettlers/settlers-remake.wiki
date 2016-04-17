@@ -60,6 +60,6 @@ You can now `Finish` the import.
 
 ### Known problems
 
-Eclipse cannot handle different test / java dependencies. Eclipse will be complaining about cyclic dependencies. You can still use it.
+The source version is not imported correctly by eclipse. Buildship (the Eclipse Gradle plugin) does not support this.
 
 We do not support compiling Android using eclipse, but feel free to try ;-).
