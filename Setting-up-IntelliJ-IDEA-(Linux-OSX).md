@@ -67,4 +67,4 @@ When you cannot run the settlers application and experience a NullPointerExcepti
 
 There seems to be a bug where IntelliJ does not recognize different classes and resources directories. This is why the resources are missing in the classpath. I did not find any way to fix this.
 
-For now, you can use Eclipse or run it manually using `./graldlew run`
+For now, you can use Android Studio (which is based on IntelliJ), Eclipse or run it manually using `./graldlew run`
