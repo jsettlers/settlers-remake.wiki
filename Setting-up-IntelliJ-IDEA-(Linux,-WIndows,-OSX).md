@@ -71,7 +71,10 @@ In `Gradle Project Data to Import` dialog click `OK`
 
 In the project jsettlers.main.swing, find the class SwingManagedJSettlers. Run it.
 
-## NPE on run
+
+## Troubleshooting
+
+### NPE on run
 
 When you cannot run the settlers application and experience a NullPointerException on start, you cannot run the application from inside IntelliJ idea.
 
