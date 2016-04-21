@@ -11,7 +11,16 @@ This should have created a new directory: `settlers-remake`
 
 ## Install Android SDK
 
+### Linux
 Linux users download the command line tools at the bottom of the [Android SDK](http://developer.android.com/sdk/index.html) page.
+
+### Windows
+
+Windows users have two options:
+* download [Android Studio](http://developer.android.com/sdk/index.html)(which can be used as alternative to IntelliJ) and install the AndroidSDK during the installation process by following the instrctions
+* or download the command line tools at the bottom of the [Android SDK](http://developer.android.com/sdk/index.html) page.
+
+### OSX
 
 ```bash
 # Mac
@@ -19,19 +28,14 @@ brew install android # install SDK Manager
 android              # start SDK Manager GUI
 ```
 
+
+### When you have the Android SDK Manager installed...
+
+open it and select the following packages.
+
 Install the following items
-* Tools/Android SDK Build-tools version 23.0.3
-* Android 4.4.2 (API 19)/SDK Platform
-* Android 4.4.2 (API 19)/ARM EABI v7a System Image
-* Android 4.4.2 (API 19)/Intel x86 Atom System Image
-* Android 4.4.2 (API 19)/Google APIs (x86 System Image)
-* Android 4.4.2 (API 19)/Google APIs
-* Android 4.4.2 (API 19)/Glass Development Kit Preview
-* Android 4.4.2 (API 19)/Sources for Android SDK
+* Tools/Android SDK Build-tools version 23.0.1
 * Android 4.0.3 (API 15)/SDK Platform
-* Android 4.0.3 (API 15)/ARM EABI v7a System Image
-* Android 4.0.3 (API 15)/Intel x86 Atom System Image
-* Android 4.0.3 (API 15)/MIPS System image
 * Android 4.0.3 (API 15)/Google APIs
 * Android 4.0.3 (API 15)/Sources for Android SDK
 
