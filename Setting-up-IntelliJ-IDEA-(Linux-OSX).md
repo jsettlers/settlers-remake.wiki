@@ -20,7 +20,7 @@ android              # start SDK Manager GUI
 ```
 
 Install the following items
-* Tools/Android SDK Build-tools version 19.1
+* Tools/Android SDK Build-tools version 23.0.3
 * Android 4.4.2 (API 19)/SDK Platform
 * Android 4.4.2 (API 19)/ARM EABI v7a System Image
 * Android 4.4.2 (API 19)/Intel x86 Atom System Image
