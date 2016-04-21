@@ -39,9 +39,15 @@ Install the following items
 * Android 4.0.3 (API 15)/Google APIs
 * Android 4.0.3 (API 15)/Sources for Android SDK
 
-Create local.properties file in `settlers-remake` folder to tell IntelliJ IDEA where to find the Andoid SDK
+Create local.properties file in `settlers-remake` folder to tell IntelliJ IDEA where to find the Andoid SDK.
 ```bash
+# Mac
 echo "sdk.dir=/usr/local/opt/android-sdk" >> local.properties
+```
+
+The file should look like this (on Windows your path will look different).
+```
+sdk.dir=/usr/local/opt/android-sdk
 ```
 
 ## Start IntelliJ IDEA
