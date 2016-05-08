@@ -69,15 +69,15 @@ In `Gradle Project Data to Import` dialog click `OK`
 
 ## Run using Swing
 
-In the project jsettlers.main.swing, find the class SwingManagedJSettlers. Run it.
-
-
-## Troubleshooting
-
-### NPE on run
-
-When you cannot run the settlers application and experience a NullPointerException on start, you cannot run the application from inside IntelliJ idea.
-
-There seems to be a bug where IntelliJ does not recognize different classes and resources directories. This is why the resources are missing in the classpath. I did not find any way to fix this.
-
-For now, you can use Android Studio (which is based on IntelliJ), Eclipse or run it manually using `./graldlew run`
+* In the project jsettlers.main.swing, find the class SwingManagedJSettlers.
+* Create a run configuration.
+* To prevent a NoClassDefFoundError and to run the latest code changes, edit the run configuration.
+* add a "Before launch" step by clicking the + button
+![](https://raw.githubusercontent.com/jsettlers/settlers-remake/master/docs/eclipse-setup/07_ideaRunConfiguration.png)
+* Select "Run Gradle task"
+![](https://raw.githubusercontent.com/jsettlers/settlers-remake/master/docs/eclipse-setup/08_ideaRunConfiguration.png)
+* Choose the root "settlers-remake" Gradle project
+![](https://raw.githubusercontent.com/jsettlers/settlers-remake/master/docs/eclipse-setup/09_ideaRunConfiguration.png)
+* Type in the "compileJava" task (If you like to run a test, type in "compileTestJava"
+![](https://raw.githubusercontent.com/jsettlers/settlers-remake/master/docs/eclipse-setup/10_ideaRunConfiguration.png)
+* Now you can remove the default "Make" step in "Before launch" to reduce the compile time
