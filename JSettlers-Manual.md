@@ -10,9 +10,10 @@ The following image shows the current menu.
 
 ![Image of the menu of JSettlers.](https://github.com/andreas-eberle/settlers-remake/blob/master/docs/wiki/manual/JSettlers_Menu.png)
 
-- "neues Einzelspiel" = "start new single player game": As there is no AI player yet, this can be seen as "creative mode" ;). There is currently no enemy on the map if you play this type of game, but you can play normally with your fraction. 
-- "Spiel laden" = "load game": This allows you to start a saved game (press F2 to save a game). 
-- "neues Netzwerkspiel" = "start new network game": Here you can start a new network game. After you've chosen the map, you'll be shown a list of the players that already joined the game. As soon as all of them are ready, any player can start the game.
+- "Einzelspielerspiel starten" = "start new single player game": Play against different types of AIs.
+- "Spiel laden" = "load game": This allows you to start a saved singleplayer game (press F2 to save a game).
+- "Einstellungen" = "settings": Here you can configure your multiplayer name.
+- "Neues Netzwerkspiel" = "start new network game": Here you can start a new network game. After you've chosen the map, you'll be shown a list of the players that already joined the game. As soon as all of them are ready, the host can start the game.
 - "Netzwerkspiel beitreten" = "join a multiplayer game": When selecting this option, a list of network games waiting for players, is displayed. Select the game you want to join and continue with the "Start" button in the lower right corner.
 
 ## In the Game
