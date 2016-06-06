@@ -55,6 +55,18 @@ As soon as you started a game, you'll see the following interface. In the left m
     3. The third button is used to **destroy a building**. Alternatively, the **ENTF** key can be used. A part of the materials used to construct the building are regained, when destroying it. 
   - The materials required for a building are not displayed at the moment. However, most of the buildings cost exactly the same as in the original game.
 
+## Shortcuts
+
+The following list shows some important shortcuts that can be used in the game.
+
+| Shortcut | Effect | 
+|---|---|
+| F2 | Save the game (only single player can be loaded at the moment) |
+| ALT + ENTER | Switch between Full Screen and Window mode |
+| q | Leave the current game (WARNING: this directly quits the game without asking again!) |
+| Delete-Key | Destroys / kills the currently selected building or unit. |
+| Right Mouse Button (Settlers) | Sends the selected settlers to the clicked position (if they are soldiers, pioneers, geologists, thieves or priests) |
+| Right Mouse Button (Building) | Sets the work area |
 
 # Map Editor
 todo
