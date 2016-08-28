@@ -50,6 +50,8 @@ Download the latest eclipse for Java release.
 
 Start eclipse. You can chose any workspace you want but I suggest you use the root directory of our git.
 
+We recommend installing a GIT-Plugin, Checkstyle and Findbugs.
+
 Go to `File`->`Import...`. Select `Gradle Project`.
 
 Click `Next` until you are asked for the `Project root directory`. Enter the git root there.
