@@ -75,6 +75,9 @@ These plugins can be downloaded via the "Eclipse Marketplace".
 ### Tips & Tricks for Developers
 The following tips can help you getting started with developing on this project.
 
+#### Java8 Support with Retrolambda and Streamsupport Frameworks
+To be able to use most Java8 features, we are using the Retrolambda and Streamsupport frameworks. Please have a look at the [wiki page discussing this in more detail](https://github.com/jsettlers/settlers-remake/wiki/Frameworks-&-Java8).
+
 #### Correct Working Directory
 In order to run JSettlers properly as developer, you must start the `jsettlers.main.swing.SwingManagedJSettlers` main method in the correct working directory. This working directory is the `jsettlers.main.swing` subproject folder in the GIT repository. Only when using this working directory, the required config.prp file can be found (when developing).
 
