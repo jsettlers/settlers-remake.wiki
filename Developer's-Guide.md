@@ -47,12 +47,6 @@ Set the combining imports thresholds to 99.
 
 [[https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/06_ideaImportsConfiguration.png|alt=organize imports in idea]]
 
-#### Further Plugins
-- Android Development Tools for Eclipse: Required for building, running and developing the Android version of JSettlers in Eclipse. You furthermore require the Android SDK installed on your machine. Even if you don't want to develop the Android version, this is recommended, as without it, you will have compile errors in the Android projects, making it hard to find real compile errors introduced by your changes.
-- FindBugs: Runs a static code analysis to detect potential bugs and bad code.
-
-These plugins can be downloaded via the "Eclipse Marketplace". 
-
 
 ### Tips & Tricks for Developers
 The following tips can help you getting started with developing on this project.
@@ -82,10 +76,6 @@ To ease development, JSettlers supports several command line parameters. Amongst
   - This tool lets you create a savegame from a replay file at a specified target time. Any remaining tasks of the replay that happen after the target time, will be saved to a new replay file `replayForSavegame.log`. This helps when searching a bug that happened after some hours of playing with a replay file. Instead of needing to replay the whole game every time you want to start the debugging over, you can create a savegame close to the time the bug happens and start replaying from there.
   - `--targetTime=<X>` specifies the game time of the savegame. This time is specified in minutes.
   - `--replayFile=<PATH TO FILE>` gives the path to the replay file used as source.
-
-#### Known Issues
-*  The project "jsettlers.main.android" displays a classpath error (red exclamation mark on the project symbol)
-  * Right click the project, select "Run As" -> "Android Application". This causes the missing dependency to be built. Please note, the first run may fail, with the message that there are errors in the project. After that, simply wait until Eclipse detects that the errors are no longer valid. Then you can run the project as Android Application and install it on your device.
 
 #### Project Structure Overview
 The JSettlers code is divided into multiple projects. In the following, there main purposes will be described.
