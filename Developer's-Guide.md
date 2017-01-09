@@ -1,6 +1,6 @@
 ## Developer's Guide
 
-This project can be built using the [Eclipse IDE](http://www.eclipse.org) (versions Luna and Mars are tested). The development process follows the [Fork & Pull](https://help.github.com/articles/using-pull-requests/#fork--pull) principle. 
+This project can be built using the [IntelliJ IDEA](https://www.jetbrains.com/idea/) and [Android Studio](https://developer.android.com/studio/index.html). The development process follows the [Fork & Pull](https://help.github.com/articles/using-pull-requests/#fork--pull) principle. 
 
 ### A Word in Advance
 The code of this project has grown over years. Furthermore, I never expected this project to get so far. However, I want to make clear that I know there is still a lot to do and that some parts of the code need to evolve. Therefore I'm glad you want to help. If you find ugly code, you know a better way to do something or you think the architecture needs to be changed, feel free to tell me. Feel free to open tickets for these proposals, so everybody can have a look on them and share their opinion.
@@ -8,18 +8,19 @@ The code of this project has grown over years. Furthermore, I never expected thi
 Moreover, if you have any questions or additions to this guide, feel free to write me. As the documentation on this project is rather small, I'm also looking forward to improvements to it.
 
 ### Development Process
+
+#### Prerequsites:
+* The project maintainers develop with Android Studio and IntelliJ IDEA. At the moment we cannot support Eclipse. If you find any outdated references to Eclipse in this manual, please inform us. 
+* Furthermore you need to install the Android SDK (can be installed with Android Studio) to be able to work with the Android projects.
+
+#### Setting up your Development Environment
 In order to assist development, follow these steps:
 
 1. Make sure you have installed the Java Development Kit (JDK). If you're on Windows, make sure the JAVA_HOME variable is added as a Windows variable. JAVA_HOME should point to the location of your JDK installation (example: C:\Program Files\Java\jdk1.8.0_60)
 2. Fork this repository.
 3. Clone the forked repository to your local machine.
-4. Import all projects in the cloned repository into your Eclipse Workspace (via "File" -> "Import" -> "Existing Projects into Workspace"). As this repository contains multiple Eclipse Projects, we recommend creating a new workspace for it.
-5. Build all the projects. This is easiest done with "CTRL + B". Alternatively, you can right click the jsettlers.main.swing -> build -> build.ant and click "Run as" and chose "Ant Build". If you have trouble building the projects, the following steps might help:
-  - Clean and build all the projects.
-  - Make sure the projects jsettlers.common and jsettlers.graphics have a source folder called "gen". If not, refresh the respective project. If it still isn't there, try to explicitly build the project (right click on the project -> "Build Project").
-  - After that, rebuild all projects (without a clean!). You can do this with "CTRL + B".
-  - If there is still a project refusing to build, try to explicitly build that one via right click on the project -> "Build Project". 
-  - If you know how to fix this trouble, I'm looking forward to your hints and code changes ;).
+4. Open the main folder of the project in your IntelliJ IDEA or Android Studio. 
+5. The IDE should automatically sync the gradle files and you should be able to build the project.
 6. When developing changes, create a new branch off of the project's master and give it a speaking name. 
 7. Regularly commit your changes and push them to the new branch in your forked repository. 
 8. If you have questions, need help, or want to see the test results of your code, create a [Pull Request](https://help.github.com/articles/using-pull-requests/) to this repository.
@@ -29,26 +30,7 @@ In order to assist development, follow these steps:
 In order to ease collaboration and reduce unnecessary overhead, developers should follow these guidelines.
 
 #### Auto Formatter
-This project uses a common auto formatter configuration. Please stick to this convention to prevent unnecessary merge overhead. The configuration file is provided as [Eclipse Auto Formatter configuration](/docs/eclipse-setup/formatterConfiguration.xml).
-
-##### Eclipse
-To configure Eclipse correctly, open the workspace containing the project and select "Window" -> "Preferences" in the top bar. In the search field of the dialog, type "save actions" and select the Java save actions as shown in the picture below.
-
-[[https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/01_configuringSaveActions.png|alt=onfiguring save actions]]]
-
-Adjust your settings to match the ones of the figure before clicking on "Formatter" and then "Import".
-
-[[https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/02_importingFormatter.png|alt=importing formatter]]
-
-The [formatter configuration](https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/formatterConfiguration.xml) can be found in the repository at "docs/eclipse-setup/formatterConfiguration.xml".
-
-To prevent unnecessary merge conflicts, organize the imports as shown in the following figure.
-Add the packages ```go``` and ```jsettlers``` and order all packages as shown.
-Set the combining imports thresholds to 99.
-
-[[https://github.com/jsettlers/settlers-remake/blob/master/docs/eclipse-setup/03_eclipseImportsConfiguration.png|alt=organize imports in eclipse]]
-
-Set encoding in "General" -> "Workspace" -> "Text file encoding" to "UTF-8" (Works with all special chars of all languages)
+This project uses a common auto formatter configuration. Please stick to this convention to prevent unnecessary merge overhead. The configuration file is provided as [Eclipse Auto Formatter configuration](/docs/eclipse-setup/formatterConfiguration.xml). The configuration will be switched to an IntelliJ configuration in the future.
 
 ##### IntelliJ IDEA
 Install the Eclipse Code Formatter Plugin as shown in the following figure.
