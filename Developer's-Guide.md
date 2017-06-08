@@ -30,7 +30,7 @@ In order to assist development, follow these steps:
 In order to ease collaboration and reduce unnecessary overhead, developers should follow these guidelines.
 
 #### Auto Formatter
-This project uses a common auto formatter configuration. Please stick to this convention to prevent unnecessary merge overhead. The configuration file is provided as [Eclipse Auto Formatter configuration](/docs/eclipse-setup/formatterConfiguration.xml). The configuration will be switched to an IntelliJ configuration in the future.
+This project uses a common auto formatter configuration. Please stick to this convention to prevent unnecessary merge overhead. The configuration file is provided as [Eclipse Auto Formatter configuration](https://github.com/jsettlers/settlers-remake/tree/master/docs/eclipse-setup/formatterConfiguration.xml). The configuration will be switched to an IntelliJ configuration in the future.
 
 ##### IntelliJ IDEA
 Install the Eclipse Code Formatter Plugin as shown in the following figure.
