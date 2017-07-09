@@ -13,7 +13,7 @@ Moreover, if you have any questions or additions to this guide, feel free to wri
 * The project maintainers develop with Android Studio and IntelliJ IDEA. At the moment we cannot support Eclipse. If you find any outdated references to Eclipse in this manual, please inform us. 
 * Furthermore you need to install the Android SDK (can be installed with Android Studio) to be able to work with the Android projects.
 
-#### Setting up your Development Environment
+#### Setting up your Development Environment (Android Studio / IntelliJ IDEA)
 In order to assist development, follow these steps:
 
 1. Make sure you have installed the Java Development Kit (JDK). If you're on Windows, make sure the JAVA_HOME variable is added as a Windows variable. JAVA_HOME should point to the location of your JDK installation (example: C:\Program Files\Java\jdk1.8.0_60)
@@ -25,6 +25,13 @@ In order to assist development, follow these steps:
 7. Regularly commit your changes and push them to the new branch in your forked repository. 
 8. If you have questions, need help, or want to see the test results of your code, create a [Pull Request](https://help.github.com/articles/using-pull-requests/) to this repository.
 9. After your changes have been reviewed and all is fine, we will merge them into the master.
+
+#### Using Eclipse
+As the project maintainers don't use Eclipse, we cannot ensure the project is compatible with it. However, the following tipps have been proposed by an Eclipse user:
+
+* Install the Gradle Eclipse Plugin: http://www.vogella.com/tutorials/EclipseGradle/article.html (install the "Buildship" plugin) 
+* JSettler has circular dependencies, which produces problems in Eclipse, follow the second post to solve the issue: https://github.com/eclipse/buildship/issues/460
+
 
 ### Development Guidelines
 In order to ease collaboration and reduce unnecessary overhead, developers should follow these guidelines.
