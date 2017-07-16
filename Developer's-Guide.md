@@ -29,7 +29,7 @@ In order to assist development, follow these steps:
 #### Using Eclipse
 As the project maintainers don't use Eclipse, we cannot ensure the project is compatible with it. However, the following tipps have been proposed by an Eclipse user:
 
-* Install the Gradle Eclipse Plugin: http://www.vogella.com/tutorials/EclipseGradle/article.html (install the "Buildship" plugin) 
+* Import the project as gradle project
 * JSettler has circular dependencies, which produces problems in Eclipse, follow the second post to solve the issue: https://github.com/eclipse/buildship/issues/460
 
 
